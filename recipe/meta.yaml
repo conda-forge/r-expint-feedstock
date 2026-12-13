@@ -3,7 +3,7 @@
 
 package:
   name: r-expint
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1285dffcea822a5d8d65aca464783ce25d21bff4da00687f817efc205d249fda
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
